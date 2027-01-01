@@ -1,0 +1,16 @@
+{
+  "name": "phone-trackpad",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Use your phone's browser as a trackpad and keyboard for a Windows PC",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test \"test/*.test.js\""
+  },
+  "devDependencies": {
+    "playwright": "1.56.1"
+  }
+}
